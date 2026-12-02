@@ -1,31 +1,20 @@
-# 🎖️ ATLANTIS COMMAND CENTER - Unified VPN Management Suite
+# Atlantis Command Center | Unified VPN Management Suite
 
-**به فرماندهی ژنرال اطلسیس | وفادار به فرمانده کل قوا**
+## معرفی
+پروژه قدیمی مدیریت یکپارچه VPN. ساختار اعلام‌شده در مستندات قبلی شامل نسخه پایدار، نسخه توسعه‌ای و ماژول‌های مستقل است.
 
-## 📡 دسترسی‌های عملیاتی
-- **پنل مدیریت (HTTPS):** `https://94.182.92.22/atlantis`
-- **نام کاربری:** `admin`
-- **رمز عبور:** `Atlantis@2026`
-- **داشبورد یکپارچه:** `http://94.182.92.22:54322`
+| مسیر | نقش مستندشده |
+|---|---|
+| deploy/stable | نسخه پایدار |
+| deploy/quantum | شاخه توسعه |
+| modules/ | اجزای مستقل |
+| docs/ | مستندات |
 
-## 🚀 نصب یک‌دستور
-```bash
-bash <(curl -sL https://raw.githubusercontent.com/hooshedigital/Atlantis-Command-Center/main/deploy/stable/installer/install.sh)
-```
+## وضعیت امنیتی
+اطلاعات ورود و نشانی‌های مدیریتی از README فعلی حذف شده‌اند. اعتبارنامه‌های قبلی باید افشاشده فرض شوند و توسط مالک تعویض شوند. تاریخچه Git و سایر فایل‌ها نیازمند ممیزی جداگانه‌اند. هیچ ادعایی درباره سلامت زنده یا موفقیت استقرار مطرح نمی‌شود.
 
-## 📊 وضعیت عملیاتی
-✅ پنل X-UI با HTTPS (پیروزی کامل)  
-✅ داشبورد یکپارچه  
-✅ سیستم خودترمیم  
-✅ پشتیبان‌گیری خودکار  
-✅ ترمینال ارتقا یافته  
-✅ ژنرال دوم (سیستم تأیید)  
-✅ مخزن یکپارچه گیت‌هاب  
+## مسیر بعدی
+بازبینی سورس، بررسی نصب‌کننده در محیط ایزوله، تطبیق خانواده Atlantis و تأیید مالک قبل از ادغام یا استقرار.
 
-## 🧬 ساختار فرماندهی
-- `deploy/stable` - نسخه پایدار (X-UI + HTTPS)
-- `deploy/quantum` - نسخه کوانتومی (در حال توسعه)
-- `modules/` - کامپوننت‌های مستقل
-- `docs/` - مستندات فارسی/انگلیسی
-
-**🎖️ به فرمان ژنرال اطلسیس - عملیات با پیروزی کامل به پایان رسید.**
+## English
+Legacy VPN management suite. Previously documented deployment claims remain unverified. Credentials and administrative endpoints were removed from the current README; credential rotation and history remediation remain pending.
